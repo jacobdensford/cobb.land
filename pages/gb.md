@@ -56,6 +56,7 @@ A collection of (almost) organized links.
 - [Modded Gameboy [sic] Club](https://moddedgameboy.club/)
 - [Game Boy Wiki](https://gbwiki.org/) ([Game Boy Wiki mirror](https://gameboy.github.io))
 - [ConsoleMods Wiki](https://consolemods.org/wiki/Main_Page) (specifically the [Game Boy](https://consolemods.org/wiki/Game_Boy:Game_Boy_Mods_Wiki) section)
+- [Dan Docs](https://shonumi.github.io/dandocs.html)
 
 ### Dev Resources
 
